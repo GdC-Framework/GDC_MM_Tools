@@ -28,15 +28,19 @@ GAME_DIR = Path(os.environ.get("ENFUSION_GAME_PATH") or STEAM / "Arma Reforger")
 TOOLS_DIR = Path(os.environ.get("ENFUSION_WORKBENCH_PATH") or STEAM / "Arma Reforger Tools")
 WB_DIR = TOOLS_DIR / "Workbench"
 WB = WB_DIR / "ArmaReforgerWorkbenchSteamDiag.exe"
-MM_TOOLS = REPO / "GDC_AR_Misc" / "GDC AR Mission Maker Tools"
+MM_TOOLS = REPO / "GDC AR Mission Maker Tools"
 TEST_ADDON = HERE / "GDC Check Mission Tests"
 TEST_ADDON_GUID = "6C0A11E0C4EC5001"
 WORK = HERE / "_work"
 PROFILE = "GDCCheckTests"
 LOGS = Path.home() / "Documents" / "My Games" / PROFILE / "logs"
-ADDON_DIRS = [GAME_DIR / "addons", REPO / "GDC_AR_Misc", REPO / "GDC_AR_Missions", HERE,
-              REPO / "GDC_AR_ModPack" / "GDC_RL_Fixes",
-              Path.home() / "Documents" / "My Games" / "ArmaReforgerWorkbench" / "addons"]
+# The other GDC repositories, cloned next to this one. A missing one is left out: the Workbench then takes the
+# downloaded version of the mod
+GDC_LIB = REPO.parent / "GDC_AR_Lib"
+GDC_MODS = REPO.parent / "GDC_AR_Mods"
+ADDON_DIRS = [d for d in (GAME_DIR / "addons", REPO, GDC_LIB, GDC_MODS / "GDC_AR_Missions", HERE,
+                          GDC_MODS / "GDC_AR_ModPack" / "GDC_RL_Fixes",
+                          Path.home() / "Documents" / "My Games" / "ArmaReforgerWorkbench" / "addons") if d.exists()]
 TIMEOUT = 300
 
 # T_Faulty: rule -> (count, severity, text expected in the "where" of one of the findings, or None)
@@ -273,7 +277,7 @@ def main():
         # the lobby (original Reforger Lobby) is declared here: GDC AR Lib no longer brings it;
         # GDC RL Fixes avoids RL's NULL pointer on playable groups in the World Editor (RL issue #78)
         addons = "66273C703D4DFCEF,6AC540B09694CF5F,690756F509F253EB,1337133713371337,5EAF2B0473DB5A99,67DDBE71BC69D657"
-        text = run_workbench(results, "skeleton", REPO / "GDC_AR_Missions" / "GDC_Missions" / "addon.gproj", addons, "WorldEditor",
+        text = run_workbench(results, "skeleton", GDC_MODS / "GDC_AR_Missions" / "GDC_Missions" / "addon.gproj", addons, "WorldEditor",
                              "GDC_MMMissionCheckPlugin", '-checkWorld="worlds/tanin69/_Tests/skeleton/skeleton.ent"', args.keep_logs)
         check_world(results, "skeleton", text, SKELETON)
 

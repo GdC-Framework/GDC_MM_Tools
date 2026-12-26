@@ -1,6 +1,6 @@
 # Vérificateur de la base de connaissance de Check Mission
 
-`check_kb.py` vérifie la base de connaissance de la vérification de mission (`GDC_AR_Misc/GDC AR Mission Maker Tools/GDC_AR_MissionCheck_KB/`) par rapport au catalogue des règles du plugin :
+`check_kb.py` vérifie la base de connaissance de la vérification de mission (`GDC AR Mission Maker Tools/GDC_AR_MissionCheck_KB/`) par rapport au catalogue des règles du plugin :
 
 - chaque fiche existe en anglais (`<id>.md`) et en français (`<id>.fr.md`) ;
 - chaque règle du catalogue (`rule.m_sKB`) renvoie à une fiche qui existe ;

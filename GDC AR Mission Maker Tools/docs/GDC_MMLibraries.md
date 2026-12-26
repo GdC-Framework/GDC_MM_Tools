@@ -46,4 +46,4 @@ Run **Update MM Libraries** again: new prefabs are added, and prefabs of addons 
 
 ## Tests for the addon maintainers (AI food, ha!)
 
-Automated tests (maintainers): [Tools/MMLibrariesTests](../../../Tools/MMLibrariesTests/README.md) (in French).
+Automated tests (maintainers): [Tools/MMLibrariesTests](../../Tools/MMLibrariesTests/README.md) (in French).

@@ -138,7 +138,7 @@ class GDC_MMCheckCatalog
 	protected static ref array<ref GDC_MMCheckRule> s_aRules;
 
 	//! Where the knowledge base sheets are read: the public GitHub repository, their only home (the GDC wiki links to them)
-	protected static const string SHEET_URL = "https://github.com/GdC-Framework/GDC_AR_Mods/blob/main/GDC_AR_Misc/GDC%20AR%20Mission%20Maker%20Tools/GDC_AR_MissionCheck_KB/";
+	protected static const string SHEET_URL = "https://github.com/GdC-Framework/GDC_MM_Tools/blob/main/GDC%20AR%20Mission%20Maker%20Tools/GDC_AR_MissionCheck_KB/";
 
 	//------------------------------------------------------------------------------------------------
 	//! \return address of a knowledge base sheet in the current language, empty without a sheet

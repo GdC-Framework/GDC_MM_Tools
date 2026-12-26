@@ -1,6 +1,6 @@
 #ifdef WORKBENCH
 //! Rule of the server configs written by GDC_MMServerModsPlugin (Server Config), also read by GDC's supervision
-//! script (Tools/ModSync/mod_supervision.py order).
+//! script (Tools/ModSync/mod_supervision.py order, in the GDC_AR_Mods repository).
 //! GDC's own is Configs/GDC MM/ServerMods.conf; a group wanting another one creates a config inheriting it in their
 //! GDC Mission Maker Local addon and selects it in the plugin settings.
 //! Order of a list: terrain, the mission's own mods (each after its pinned dependencies), the base mods with the lobby

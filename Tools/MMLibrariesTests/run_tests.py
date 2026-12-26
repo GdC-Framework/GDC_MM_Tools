@@ -36,17 +36,20 @@ WORKBENCH = os.path.join(WORKBENCH_DIR, "ArmaReforgerWorkbenchSteamDiag.exe")
 PROFILE = "GDCMMTest"
 PROFILE_LOGS = os.path.join(os.path.expanduser("~"), "Documents", "My Games", PROFILE, "logs")
 WORKBENCH_ADDONS = os.path.join(os.path.expanduser("~"), "Documents", "My Games", "ArmaReforgerWorkbench", "addons")
-MMTOOLS_GPROJ = os.path.join(REPO, "GDC_AR_Misc", "GDC AR Mission Maker Tools", "addon.gproj")
+MMTOOLS_GPROJ = os.path.join(REPO, "GDC AR Mission Maker Tools", "addon.gproj")
 
 # The first folder holding an addon ID wins: _work comes before the Workbench addons folder,
 # where the mission maker's own GDC Mission Maker Local usually is.
 ADDON_DIRS = [
     os.path.join(GAME_DIR, "addons"),
-    os.path.join(REPO, "GDC_AR_Misc"),
+    REPO,
+    os.path.join(os.path.dirname(REPO), "GDC_AR_Lib"),  # GDC AR Lib repository, cloned next to this one
     HERE,
     WORK,
     WORKBENCH_ADDONS,
 ]
+# Without the GDC AR Lib repository, the Workbench takes the downloaded version. _work is created later: always kept.
+ADDON_DIRS = [d for d in ADDON_DIRS if d == WORK or os.path.isdir(d)]
 
 LIBRARY_ID = check_library.LIBRARY_ADDON_ID
 TESTS_ID = "GDC MM Tools Tests"

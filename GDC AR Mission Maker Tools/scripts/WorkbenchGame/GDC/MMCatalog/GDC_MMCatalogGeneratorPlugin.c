@@ -17,7 +17,7 @@ class GDC_MMLibraryItem
 //! created by the first run; regenerating it mirrors the loaded addons. Never published, missions do not depend on it.
 //! The same addon holds the mission maker's own configs (e.g. a mission skeleton inheriting GDC's).
 //! Also writes GDC_MMLibraryIndex, the addon each library prefab comes from, named to mission makers dropping it without that addon.
-//! Command line, for automated tests (Tools/MMLibrariesTests in the GDC_AR_Mods repository), without any dialog:
+//! Command line, for automated tests (Tools/MMLibrariesTests in the GDC_MM_Tools repository), without any dialog:
 //! -wbModule=ResourceManager -plugin=GDC_MMCatalogGeneratorPlugin -run [-mmLibraryFolder="<folder of a new library addon>"]
 //! updates the loaded library addon, or creates it in -mmLibraryFolder when it is not loaded; exit code 0 on success.
 [WorkbenchPluginAttribute(

@@ -11,7 +11,7 @@ import re
 import sys
 from pathlib import Path
 
-ADDON = Path(__file__).resolve().parents[2] / "GDC_AR_Misc" / "GDC AR Mission Maker Tools"
+ADDON = Path(__file__).resolve().parents[2] / "GDC AR Mission Maker Tools"
 KB_DIR = ADDON / "GDC_AR_MissionCheck_KB"
 CATALOGUE = ADDON / "scripts" / "WorkbenchGame" / "GDC" / "MissionCheck" / "GDC_MMMissionCheckCatalog.c"
 ID_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")

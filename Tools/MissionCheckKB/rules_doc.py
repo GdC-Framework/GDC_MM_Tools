@@ -12,7 +12,7 @@ import re
 import sys
 from pathlib import Path
 
-ADDON = Path(__file__).resolve().parents[2] / "GDC_AR_Misc" / "GDC AR Mission Maker Tools"
+ADDON = Path(__file__).resolve().parents[2] / "GDC AR Mission Maker Tools"
 CATALOGUE = ADDON / "scripts" / "WorkbenchGame" / "GDC" / "MissionCheck" / "GDC_MMMissionCheckCatalog.c"
 GUIDES = {"en": ADDON / "docs" / "GDC_CheckMission.md", "fr": ADDON / "docs" / "GDC_CheckMission.fr.md"}
 KB_LINK = "../GDC_AR_MissionCheck_KB/"

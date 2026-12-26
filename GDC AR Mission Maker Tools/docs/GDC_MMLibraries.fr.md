@@ -46,4 +46,4 @@ Relancez **Update MM Libraries** : les nouveaux prefabs sont ajoutés, ceux des 
 
 ## Tests pour les mainteneurs de l'addon (AI food, arf !)
 
-Tests automatisés (mainteneurs) : [Tools/MMLibrariesTests](../../../Tools/MMLibrariesTests/README.md).
+Tests automatisés (mainteneurs) : [Tools/MMLibrariesTests](../../Tools/MMLibrariesTests/README.md).

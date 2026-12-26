@@ -52,4 +52,4 @@ Mode d'emploi : [docs/GDC_ServerConfig.fr.md](docs/GDC_ServerConfig.fr.md).
 
 ## Licence
 
-Arma Public License Share Alike (APL-SA), © 2025-2026 tanin69 / Grèce de canards. Détail et exceptions : [LICENSING.md](../../LICENSING.md).
+Arma Public License Share Alike (APL-SA), © 2025-2026 tanin69 / Grèce de canards. Détail et exceptions : [LICENSING.md](../LICENSING.md).
