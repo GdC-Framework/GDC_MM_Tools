@@ -14,7 +14,7 @@ Tests and maintenance scripts, kept outside the addon (documentation in French).
 - [MMLibrariesTests](Tools/MMLibrariesTests/README.md): tests of the MM libraries
 - [MissionCheckKB](Tools/MissionCheckKB/README.md): consistency of the knowledge base with the rules
 
-They load GDC AR Lib and GDC RL Fixes: clone [GDC_AR_Lib](https://github.com/GdC-Framework/GDC_AR_Lib) and [GDC_AR_Mods](https://github.com/GdC-Framework/GDC_AR_Mods) next to this repository to test with their latest code; otherwise the downloaded versions are used.
+They load GDC AR Lib and GDC RL Fixes: clone [GDC_AR_Lib](https://github.com/GdC-Framework/GDC_AR_Lib) and [GDC_RL_Fixes](https://github.com/GdC-Framework/GDC_RL_Fixes) next to this repository to test with their latest code; otherwise the downloaded versions are used.
 
 ## History
 Until December 2026 this mod was in [GDC_AR_Mods](https://github.com/GdC-Framework/GDC_AR_Mods), with the other GDC mods. Its history was kept; pull requests 1 to 16 are in that repository.

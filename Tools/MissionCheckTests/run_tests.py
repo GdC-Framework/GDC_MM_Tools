@@ -39,7 +39,7 @@ LOGS = Path.home() / "Documents" / "My Games" / PROFILE / "logs"
 GDC_LIB = REPO.parent / "GDC_AR_Lib"
 GDC_MODS = REPO.parent / "GDC_AR_Mods"
 ADDON_DIRS = [d for d in (GAME_DIR / "addons", REPO, GDC_LIB, GDC_MODS / "GDC_AR_Missions", HERE,
-                          GDC_MODS / "GDC_AR_ModPack" / "GDC_RL_Fixes",
+                          REPO.parent / "GDC_RL_Fixes",
                           Path.home() / "Documents" / "My Games" / "ArmaReforgerWorkbench" / "addons") if d.exists()]
 TIMEOUT = 300
 
