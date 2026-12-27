@@ -41,7 +41,6 @@ APL-SA in short (only the full text is binding): you may adapt and share this ma
 
 Exceptions:
 
-- **Standalone scripts** (`*.py`): [GNU GPL v3 or later](LICENSE-GPL).
 - **CPC badge**, the GDC emblem, in the addon's `thumbnail.png`: derived from the *Canard PC* magazine and used with its permission. Do not reuse it without Canard PC's permission.
 - **Bohemia Interactive content**: some files modify or build on Arma Reforger files. Our changes are under APL-SA; the original content remains Bohemia Interactive's, under its own terms.
 
