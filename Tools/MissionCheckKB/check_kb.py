@@ -5,6 +5,9 @@ Knowledge base: GDC AR Mission Maker Tools/GDC_AR_MissionCheck_KB/, one sheet pe
 Catalogue: scripts/WorkbenchGame/GDC/MissionCheck/GDC_MMMissionCheckCatalog.c, rule.m_sKB = "<id>".
 The report of the plugin gives the GitHub address of each finding's sheet: the sheets must be pushed.
 
+Checked: every sheet exists in both languages; every rule names a sheet that exists; every sheet belongs to a rule or
+says it is planned; both indexes list every sheet. How to write a sheet: see the index of the knowledge base.
+
     python check_kb.py    exit 1 on an error
 """
 import re

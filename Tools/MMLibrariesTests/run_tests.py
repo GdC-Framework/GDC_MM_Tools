@@ -1,4 +1,5 @@
-"""Automated tests of "Update MM Libraries" (GDC Mission Maker Tools), see README.md.
+"""Automated tests of "Update MM Libraries" (GDC Mission Maker Tools). Takes 2 to 3 minutes; can run while another
+Workbench is open.
 
 Runs the Workbench from the command line on a test library in _work/ (never the mission maker's own library),
 then checks the files (check_library.py), the Workbench log and what the Workbench registered
@@ -10,6 +11,28 @@ Usage: python run_tests.py [--full] [--authorize-scripts]
                        Off by default: the user decides each time whether to lift this protection;
                        without it, someone must click the dialog at each Workbench start.
 Exit code 0 when every step passes. Logs and reports are kept in _work/results/.
+
+Steps:
+  1. creation with TILW and GDC AR Lib          5. registration with RHS
+  2. registration by the Workbench              6. opening without RHS: the index names the missing addon
+  3. update without any change: nothing moves   7. update without RHS: back to the library of step 1
+  4. RHS added: new prefabs, old GUIDs kept     8. creation refused when the folder already holds an addon
+  9. --full: whole GDC modset, with the duration
+Every step also checks that the log has no script error, so that the addon compiles.
+
+How it works: the Workbench runs with -gproj, -addonsDir (folders to search, the base game's included), -addons (IDs),
+-profile GDCMMTest (separate logs), -wbModule=ResourceManager and -plugin=<class> -run: RunCommandline() of the plugin
+runs, then closes the Workbench with its exit code. When two addons have the same ID, the first folder of -addonsDir
+wins: _work comes before the Workbench's addons folder, where the mission maker's own library usually is. The script
+refuses to start if another library would come first.
+  - GDC_MMCatalogGeneratorPlugin, the tool itself: updates the loaded library, or creates it in -mmLibraryFolder.
+  - GDC_MMLibrariesCheckPlugin, in "GDC MM Tools Tests" (never published): writes to -mmTestReport the parent of each
+    library prefab, whether the drop plugin intercepts it, and its addon in the index.
+
+To test by hand in the Workbench: first run from the menu (dialogs, default folder, other folder with "Add Existing
+Project"); opening with only GDC Mission Maker Local ticked; the three libraries in the Prefab Library panel; real
+drops in the view (entity, orientation, markers, areas), drop of a prefab whose addon is missing, mixed drop.
+Not tested: Coalition Lobby markers (COA_ManualMarker).
 """
 import os
 import re

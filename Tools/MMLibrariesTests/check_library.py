@@ -2,6 +2,9 @@
 
 Usage: python check_library.py "<folder of the GDC Mission Maker Local addon>"
 Exit code 0 when no problem is found. Also imported by run_tests.py.
+
+Checked: addon.gproj; folder tree; each .et is an empty child prefab named after its parent, with a unique GUID and its
+.meta; no empty folder, no orphan .meta, no parent twice in a folder; index sorted, without duplicate or base game prefab.
 """
 import os
 import re
