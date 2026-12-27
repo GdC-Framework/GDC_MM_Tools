@@ -1,12 +1,12 @@
 # Changelog
 
-Versions publiées sur le Workshop Bohemia, de la plus récente à la plus ancienne. Le texte de chaque version reprend celui publié sur le Workshop, en anglais : `ADDED`, `FIXED`, `CHANGED`
+Versions published on the Bohemia Workshop, newest first. The text of each version is the one published on the Workshop: `ADDED`, `FIXED`, `CHANGED`, `REMOVED`.
 
-À compléter à chaque publication.
+To be completed at each publication.
 
 ## GDC Mission Maker Tools
 
-[Page sur le Workshop](https://reforger.armaplatform.com/workshop/6AC540B09694CF5F-GDCMissionMakerTools)
+[Workshop page](https://reforger.armaplatform.com/workshop/6AC540B09694CF5F-GDCMissionMakerTools)
 
 ### 1.2.4 - 2026-12-26
 
@@ -64,4 +64,4 @@ Versions publiées sur le Workshop Bohemia, de la plus récente à la plus ancie
 
 ### 0.0.1 - 2026-11-04
 
-- Première publication, sans texte de version : bibliothèques MM (« Update MM Libraries ») et GDC Loadout Editor, venu de GDC AR Lib.
+- First publication, without a change note: MM libraries ("Update MM Libraries") and GDC Loadout Editor, moved from GDC AR Lib.
