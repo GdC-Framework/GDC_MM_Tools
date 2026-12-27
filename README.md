@@ -4,7 +4,7 @@ Workbench tools for mission makers: MM prefab libraries, GDC Loadout Editor, Ser
 
 - [Documentation of the mod](GDC%20AR%20Mission%20Maker%20Tools/README.md)
 - [Changelog](CHANGELOG.md): versions published on the Workshop
-- [Backlog](BACKLOG.md): work to do (French)
+- [Backlog](BACKLOG.md): work to do
 - [Licensing](LICENSING.md): APL-SA for the addon, GNU GPL v3 for the standalone scripts, and the exceptions
 
 ## Tools
